@@ -23,7 +23,7 @@ I interned on the Language Algorithms Team, where I worked on post-training hybr
 
 **[EasyR1](https://github.com/hiyouga/EasyR1)** &nbsp;·&nbsp; May 2025 – Jul 2025
 
-I helped integrate [DAPO](https://github.com/hiyouga/EasyR1/pull/369) into EasyR1, a framework for multimodal reinforcement learning.
+I helped integrate [DAPO](https://github.com/hiyouga/EasyR1/releases/tag/v0.3.1) into EasyR1, a framework for multimodal reinforcement learning.
 
 ### Projects I’ve contributed to
 
