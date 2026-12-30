@@ -4,7 +4,7 @@
   <img src="./assets/day.webp" width="100%" alt="Leijun Zhou — Yuyuko naps by the sea during the day and codes under the stars at night.">
 </picture>
 
-I’m a master’s student at [Tianjin University](https://en.tju.edu.cn/) (2024–2027). I earned my bachelor’s degree from [Beijing Jiaotong University](https://en.bjtu.edu.cn/). I’m particularly interested in harness-level RSI and the synthesis of RL environments and benchmarks. I previously worked on LLM post-training.
+I’m a master’s student at [Tianjin University](https://en.tju.edu.cn/) (2024–2027). I earned my bachelor’s degree from [Beijing Jiaotong University](https://en.bjtu.edu.cn/) (2020–2024). I’m particularly interested in harness-level RSI and the synthesis of RL environments and benchmarks. I previously worked on LLM post-training.
 
 ### Experience
 
