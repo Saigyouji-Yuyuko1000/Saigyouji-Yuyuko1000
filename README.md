@@ -4,7 +4,7 @@
   <img src="./assets/day.webp" width="100%" alt="Leijun Zhou — Yuyuko naps by the sea during the day and codes under the stars at night.">
 </picture>
 
-I’m a master’s student at [Tianjin University](https://en.tju.edu.cn/) (2024–2027). My current work focuses on agent harnesses, RL environment synthesis, and agent evaluation. I’m especially interested in how agents apply what they learn from one task to the next. I previously worked on LLM post-training.
+I’m a master’s student at [Tianjin University](https://en.tju.edu.cn/) (2024–2027). I’m particularly interested in harness-level RSI and the synthesis of RL environments and benchmarks. I previously worked on LLM post-training.
 
 ### Experience
 
