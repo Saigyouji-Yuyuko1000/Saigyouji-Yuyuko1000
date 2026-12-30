@@ -4,23 +4,20 @@
   <img src="./assets/day.webp" width="100%" alt="Leijun Zhou — Yuyuko naps by the sea during the day and codes under the stars at night.">
 </picture>
 
-Hi, I’m Leijun, a master’s student at [Tianjin University](https://en.tju.edu.cn/) (2024–2027). I earned my bachelor’s degree from [Beijing Jiaotong University](https://en.bjtu.edu.cn/).
-
-At PrismShadow, I study how agents use past experience to solve new tasks. I’m especially interested in harness-level recursive self-improvement (RSI) and in synthesizing RL environments and benchmarks. I previously worked on LLM post-training.
+I’m a master’s student at [Tianjin University](https://en.tju.edu.cn/) (2024–2027). I’m particularly interested in harness-level RSI and the synthesis of RL environments and benchmarks. I previously worked on LLM post-training.
 
 ### Experience
 
 **[PrismShadow](https://github.com/Prism-Shadow)** &nbsp;·&nbsp; Oct 2025 – Present
 
-I helped design **[PenguinHarness](https://github.com/Prism-Shadow/penguin-harness)** and built its [Self-Evolution Workbench](https://github.com/Prism-Shadow/penguin-harness-rsi-platform) to automate RSI experiments. Together with the community, I integrated methods such as [SkillAdam and SkillOpt](https://github.com/Prism-Shadow/penguin-harness/pull/1374). I co-authored the benchmark and RSI plugin specifications and help maintain the project’s [RFCs](https://github.com/Prism-Shadow/penguin-harness-community/tree/main/rfcs) and [benchmark repository](https://github.com/Prism-Shadow/penguin-harness-benchmark).
-
-- How much can agents improve through experience? We developed **[GDPevo](https://arxiv.org/abs/2608.03764)** to explore this question in real-world business settings.
-- I designed and built **[Awesome RSI](https://prism-shadow.github.io/awesome-rsi/methods/)** to help researchers compare RSI methods across [nine dimensions](https://arxiv.org/abs/2610.14625), including what agents update and what feedback guides those updates.
-- I’m building **[AutoBench](https://github.com/Prism-Shadow/penguin-harness-autobench)**, a PenguinHarness plugin that turns source material such as HarnessDev traces and open-source repositories into benchmark tasks. Each task comes with its own environment and grader.
+- I helped design **[PenguinHarness](https://github.com/Prism-Shadow/penguin-harness)** and built its [Self-Evolution Workbench](https://github.com/Prism-Shadow/penguin-harness-rsi-platform) to automate experiments in recursive self-improvement (RSI). I worked with the community to integrate methods such as [SkillAdam and SkillOpt](https://github.com/Prism-Shadow/penguin-harness/pull/1374).
+- I co-wrote the benchmark and RSI plugin specifications and help maintain the project’s [RFCs](https://github.com/Prism-Shadow/penguin-harness-community/tree/main/rfcs) and [benchmark repository](https://github.com/Prism-Shadow/penguin-harness-benchmark).
+- I co-created **[GDPevo](https://arxiv.org/abs/2608.03764)**, an RSI benchmark that measures how much prior experience helps agents solve new business tasks. I’m now building **[AutoBench](https://github.com/Prism-Shadow/penguin-harness-autobench)**, a PenguinHarness plugin that automatically turns source data into benchmark tasks and graders.
+- I designed and built **[Awesome RSI](https://prism-shadow.github.io/awesome-rsi/methods/)** to compare existing methods across [nine design dimensions](https://arxiv.org/abs/2610.14625), including what agents update and where their feedback comes from.
 
 **[Li Auto](https://www.lixiang.com/)** &nbsp;·&nbsp; Jul 2025 – Sep 2025
 
-As an intern on the Language Algorithms Team, I worked on post-training hybrid reasoning models for **MindGPT**. I also used SFT and DPO to adapt models to specific tasks.
+I interned on the Language Algorithms Team, where I worked on post-training hybrid reasoning models for **MindGPT**. I also applied SFT and DPO to specific tasks.
 
 ### Open source
 
