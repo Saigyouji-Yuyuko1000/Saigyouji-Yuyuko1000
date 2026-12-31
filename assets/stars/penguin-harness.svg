@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="20" role="img">
+  <title>PenguinHarness ★ 4.2k</title>
+  <defs>
+    <clipPath id="edge"><rect width="148" height="20" rx="3"/></clipPath>
+    <linearGradient id="shine" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".09"/>
+      <stop offset="1" stop-opacity=".09"/>
+    </linearGradient>
+    <g id="words">
+      <text x="57.5" y="14" textLength="103" lengthAdjust="spacingAndGlyphs">PenguinHarness ★</text>
+      <text x="129.5" y="14" textLength="25" lengthAdjust="spacingAndGlyphs">4.2k</text>
+    </g>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="148" height="20" fill="#253e58"/>
+    <rect x="113" width="35" height="20" fill="#23717b"/>
+    <rect width="148" height="20" fill="url(#shine)"/>
+  </g>
+  <g font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle">
+    <use href="#words" y="1" opacity=".45"/>
+    <use href="#words" fill="#fff"/>
+  </g>
+</svg>

@@ -32,10 +32,10 @@ I helped integrate [DAPO](https://github.com/hiyouga/EasyR1/releases/tag/v0.3.1)
 
 ### Projects I’ve contributed to
 
-[![PenguinHarness · GitHub stars](https://img.shields.io/github/stars/Prism-Shadow/penguin-harness?style=flat&label=PenguinHarness%20%E2%98%85&labelColor=253E58&color=23717B)](https://github.com/Prism-Shadow/penguin-harness)&nbsp;
-[![EasyR1 · GitHub stars](https://img.shields.io/github/stars/hiyouga/EasyR1?style=flat&label=EasyR1%20%E2%98%85&labelColor=253E58&color=23717B)](https://github.com/hiyouga/EasyR1)&nbsp;
-[![Awesome RSI · GitHub stars](https://img.shields.io/github/stars/Prism-Shadow/awesome-rsi?style=flat&label=Awesome%20RSI%20%E2%98%85&labelColor=253E58&color=23717B)](https://github.com/Prism-Shadow/awesome-rsi)&nbsp;
-[![GDPevo · GitHub stars](https://img.shields.io/github/stars/Prism-Shadow/GDPevo?style=flat&label=GDPevo%20%E2%98%85&labelColor=253E58&color=23717B)](https://github.com/Prism-Shadow/GDPevo)
+[![PenguinHarness · GitHub stars](./assets/stars/penguin-harness.svg)](https://github.com/Prism-Shadow/penguin-harness)&nbsp;
+[![EasyR1 · GitHub stars](./assets/stars/easyr1.svg)](https://github.com/hiyouga/EasyR1)&nbsp;
+[![Awesome RSI · GitHub stars](./assets/stars/awesome-rsi.svg)](https://github.com/Prism-Shadow/awesome-rsi)&nbsp;
+[![GDPevo · GitHub stars](./assets/stars/gdpevo.svg)](https://github.com/Prism-Shadow/GDPevo)
 
 ### A year of contributions
 

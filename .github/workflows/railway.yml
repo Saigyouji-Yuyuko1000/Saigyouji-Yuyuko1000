@@ -1,4 +1,4 @@
-name: Refresh contribution railway
+name: Refresh contribution railway and project stars
 on:
   workflow_dispatch:
   schedule:
@@ -16,12 +16,16 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Render both themes from the public calendar
         run: node scripts/railway.mjs
-      - name: Update only the two illustrations if they changed
+      - name: Refresh project stars
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/stars.mjs
+      - name: Commit changed illustrations and badges
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- assets/railway-light.svg assets/railway-dark.svg
+          git add -- assets/railway-light.svg assets/railway-dark.svg assets/stars/*.svg
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh contribution railway"
+            git commit -m "Refresh contribution railway and project stars"
             git push
           fi

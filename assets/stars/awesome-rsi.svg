@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="20" role="img">
+  <title>Awesome RSI ★ 761</title>
+  <defs>
+    <clipPath id="edge"><rect width="132" height="20" rx="3"/></clipPath>
+    <linearGradient id="shine" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".09"/>
+      <stop offset="1" stop-opacity=".09"/>
+    </linearGradient>
+    <g id="words">
+      <text x="51.5" y="14" textLength="91" lengthAdjust="spacingAndGlyphs">Awesome RSI ★</text>
+      <text x="115.5" y="14" textLength="21" lengthAdjust="spacingAndGlyphs">761</text>
+    </g>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="132" height="20" fill="#253e58"/>
+    <rect x="101" width="31" height="20" fill="#23717b"/>
+    <rect width="132" height="20" fill="url(#shine)"/>
+  </g>
+  <g font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle">
+    <use href="#words" y="1" opacity=".45"/>
+    <use href="#words" fill="#fff"/>
+  </g>
+</svg>
