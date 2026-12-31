@@ -28,7 +28,7 @@ I interned on the Language Algorithms Team, where I worked on post-training hybr
 
 **[EasyR1](https://github.com/hiyouga/EasyR1)** &nbsp;·&nbsp; May 2025 – Jul 2025
 
-I helped integrate [DAPO](https://github.com/hiyouga/EasyR1/releases/tag/v0.3.1) into EasyR1. I added [online filtering](https://github.com/hiyouga/EasyR1/pull/358) to support dynamic sampling and implemented a soft penalty for overlong responses in the [Qwen3-14B training recipe](https://github.com/hiyouga/EasyR1/pull/369).
+I helped integrate [DAPO](https://github.com/hiyouga/EasyR1/releases/tag/v0.3.1) into EasyR1. I added online filtering to support dynamic sampling and implemented a soft penalty for overlong responses in the Qwen3-14B training recipe.
 
 ### Projects I’ve contributed to
 
