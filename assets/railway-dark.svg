@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1060" height="345" viewBox="0 0 1060 345" role="img" aria-labelledby="title desc">
-<title id="title">Cherry blossom railway · 1,930 contributions</title>
+<title id="title">Cherry blossom railway · 1,937 contributions</title>
 <desc id="desc">2025-12-28 to 2026-12-31. Each marker represents one day. Larger markers indicate more contributions. A local train crosses the bay.</desc>
 <style> @keyframes travel{from{transform:translateX(-272px)}to{transform:translateX(1072px)}} @keyframes drift{from{transform:translate(0,-38px)}to{transform:translate(-96px,98px)}} @keyframes glitter{0%,100%{opacity:.24}50%{opacity:1}} .train{animation:travel 26s linear -10s infinite}.lit{animation:glitter 3s ease-in-out infinite}.bloom{animation:drift 11s linear infinite}@media (prefers-reduced-motion:reduce){.train,.lit,.bloom{animation:none!important}.train{transform:translateX(250px)}.bloom{display:none}}</style>
 <defs>
@@ -81,7 +81,7 @@
 </g>
 </defs>
 <rect x="0" y="0" width="1060" height="345" fill="url(#sky)" />
-<text x="23" y="32" font-family="ui-monospace,Consolas,monospace" font-size="21" fill="#f8f1ed" font-weight="bold">1,930 contributions</text>
+<text x="23" y="32" font-family="ui-monospace,Consolas,monospace" font-size="21" fill="#f8f1ed" font-weight="bold">1,937 contributions</text>
 <text x="284" y="31" font-family="ui-monospace,Consolas,monospace" font-size="16" fill="#f8f1ed" >252 active days</text>
 <text x="818" y="31" font-family="ui-monospace,Consolas,monospace" font-size="15" fill="#f8f1ed" >Less</text>
 <text x="1000" y="31" font-family="ui-monospace,Consolas,monospace" font-size="15" fill="#f8f1ed" >More</text>
@@ -1299,9 +1299,9 @@
 <circle class="lit" r="10.200000000000001" fill="#ffde97" fill-opacity=".23" style="animation-delay:-0s"/>
 <use xlink:href="#level4" x="0" y="0" />
 </g>
-<g transform="translate(1026 132)"><title>2026-12-31 · 20 contributions</title>
-<circle class="lit" r="10.200000000000001" fill="#ffde97" fill-opacity=".23" style="animation-delay:-1.6s"/>
-<use xlink:href="#level4" x="0" y="0" />
+<g transform="translate(1026 132)"><title>2026-12-31 · 27 contributions</title>
+<circle class="lit" r="11.56" fill="#ffde97" fill-opacity=".23" style="animation-delay:-1.6s"/>
+<use xlink:href="#level5" x="0" y="0" />
 </g>
 <g transform="translate(0 117)" shape-rendering="crispEdges">
 <path d="M782 95a17 17 0 1 0 21 23 21 21 0 0 1-21-23" fill="#ffeabd"/>
