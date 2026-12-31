@@ -11,7 +11,7 @@ I’m a third-year master’s student working at PrismShadow. I’m particularly
 **[PrismShadow](https://github.com/Prism-Shadow)** &nbsp;·&nbsp; Oct 2025 – Present
 
 - I helped design **[PenguinHarness](https://github.com/Prism-Shadow/penguin-harness)** and built its [Self-Evolution Workbench](https://github.com/Prism-Shadow/penguin-harness-rsi-platform) to automate experiments in recursive self-improvement (RSI). I worked with the community to integrate methods such as SkillAdam, SkillOpt, and RRSI.
-- I co-wrote the benchmark and RSI plugin specifications and help maintain the project’s [RFCs](https://github.com/Prism-Shadow/penguin-harness-community/tree/main/rfcs) and [benchmark repository](https://github.com/Prism-Shadow/penguin-harness-benchmark).
+- I co-wrote the benchmark and RSI plugin specifications for PenguinHarness and help maintain its [RFCs](https://github.com/Prism-Shadow/penguin-harness-community/tree/main/rfcs) and [benchmark repository](https://github.com/Prism-Shadow/penguin-harness-benchmark).
 - I co-created **[GDPevo](https://arxiv.org/abs/2608.03764)**, an RSI benchmark that measures how much prior experience helps agents solve new business tasks. I’m now building **[AutoBench](https://github.com/Prism-Shadow/penguin-harness-autobench)**, a PenguinHarness plugin that automatically turns source material such as HarnessDev traces and open-source repositories into benchmarks in the Harbor format.
 - I designed and built **[Awesome RSI](https://prism-shadow.github.io/awesome-rsi/methods/)** to compare existing methods across [nine design dimensions](https://arxiv.org/abs/2610.14625), such as what agents update and where their feedback comes from.
 
